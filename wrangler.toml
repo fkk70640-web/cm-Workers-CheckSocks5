@@ -1,6 +1,6 @@
 name = "check"
 main = "./worker.js"
-compatibility_date = "2026-05-01"
+compatibility_date = "2025-04-01"
 workers_dev = true
 
 [observability]
@@ -11,12 +11,3 @@ head_sampling_rate = 1
 enabled = true
 head_sampling_rate = 1
 invocation_logs = true
-
-# Optional: bind a custom domain route instead of *.workers.dev
-# routes = [
-#   { pattern = "check.example.com/*", zone_name = "example.com" }
-# ]
-
-# Optional: override the footer HTML exposed as env.BEIAN in the Worker
-# [vars]
-# BEIAN = "Example footer HTML"
