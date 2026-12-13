@@ -1,7 +1,16 @@
 name = "check"
-main = "./_worker.js"
+main = "./worker.js"
 compatibility_date = "2026-05-01"
 workers_dev = true
+
+[observability]
+enabled = true
+head_sampling_rate = 1
+
+[observability.logs]
+enabled = true
+head_sampling_rate = 1
+invocation_logs = true
 
 # Optional: bind a custom domain route instead of *.workers.dev
 # routes = [
